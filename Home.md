@@ -1,6 +1,6 @@
 Zombie survival, pictures below:
 
-![2 player and gamepad support](http://i.imgur.com/3k9spT9.png)
+![2 player and gamepad support](http://i.imgur.com/3k9spT9.png) <br>
 2 player and gamepad support.
 
 ![Area map procedural generated ](http://i.imgur.com/Awb5eR5.png)
